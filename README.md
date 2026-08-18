@@ -1,22 +1,22 @@
-# Tar Restaurant - Restaurant Website
+# Phoenix Restaurant - Restaurant Website
 
-A static Bootstrap restaurant website customized for **Tar Restaurant** in **Bonaberi, Douala, Cameroon**.
+A static Bootstrap restaurant website customized for **Phoenix Restaurant** in **Akwa Nord, Douala, Cameroon**.
 
 ## Pages
 
 - `index.html` - home page with hero, featured Cameroonian dishes, story, and opening hours
 - `menu.html` - menu tabs for starters, main courses, drinks, wine, whiskeys, and desserts
 - `gallery.html` - gallery with lightbox modal
-- `reservation.html` - reservation form and Bonaberi map embed
+- `reservation.html` - reservation form and Akwa Nord map embed
 - Floating WhatsApp button - opens a direct WhatsApp message to the restaurant
 - Floating chatbot - appears on every page and answers common restaurant questions
 
 ## Restaurant Details
 
-- Name: Tar Restaurant
-- Location: Bonaberi, Douala, Cameroon
-- Phone: 650770957
-- Email: tarjoeltar@gmail.com
+- Name: Phoenix Restaurant
+- Location: Akwa Nord, Douala, Cameroon
+- Phone: 651535103
+- Email: gillesvalerethiam@gmail.com
 - Cuisine: Purely Cameroon based meals and drinks
 
 ## Editing Notes
